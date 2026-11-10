@@ -1,0 +1,55 @@
+# The cave arena (Solaris VII Gamemaster's Book p.56, Iron Mountain): two map
+# sections laid edge to edge, the hex grid not offset, the first chosen by the
+# Initiative winner and the second by the other player, who also says which
+# side of the first it joins.
+#
+# A MAP SET UP BY ITS PLAYERS: the game finds every `.mapsetup` file in the
+# board set and offers it. Its sheets are the boards in this file's folder.
+
+# What the game calls it, and the battle rules it is fought under.
+id: cave
+arena: cave
+# Its name on the set-up panel and on the board switch (translation keys).
+title: ARENA_CAVE
+label: BOARD_PICKER_CAVE
+
+# THE SECTIONS: this folder's boards ten hexes square, tunnels cut through
+# impassable rock, opening at the middle of the edges named in their names.
+# Each is called by the part of its file name the pattern picks out (its
+# openings and number, "NESW05").
+sheets:
+  size: 10x10
+  name: "[NESW]+%d+$"
+
+# WHO CHOOSES: the roll-off's winner (1) the first section, then the other
+# player (2) the second, on a side of the first.
+picks:
+  - chooser: 1
+  - chooser: 2
+    beside: 1
+
+# The joined board's tags.
+tags: [ Arena ]
+
+# THE ROCK: the terrain a 'Mech cannot stand in. A section joins another only
+# where their tunnels meet: an open hex of one beside an open hex of the other.
+blocked: impassable
+openings_meet: true
+
+# The tiles write their rock as level 20; sight is blocked by height and
+# nothing on a board stands higher than its floor and a 'Mech, so three levels
+# over the highest floor blocks every line level 20 did, and lets the camera
+# see down into the tunnels.
+blocked_over_floor: 3
+
+# THE MARKED HEXES each section carries (p.56): the book prints dragons (a mine
+# or a pit, rolled for on entry) and Draconis symbols (an obstruction, rolled
+# for in sight) on its maps; these sections mark none, so each gets these on
+# its open tunnel floor, away from its edges and out of water, the same hexes
+# every time for the same section.
+marks:
+  - terrain: "cave_dragon:1"
+    count: 2
+  - terrain: "cave_symbol:1"
+    count: 1
+marks_avoid: [ water ]
