@@ -1,0 +1,14 @@
+# The Scrapyard (Solaris: The Reaches pp.31-33), a challenge match's arena.
+#
+# AN ARENA: the game finds every `.arena` file in the board set and offers it
+# for a challenge match. Its board is in this file's folder.
+
+# What the game calls it.
+id: scrapyard
+# Its name in the lobby (a translation key).
+title: ARENA_SCRAPYARD
+# Its board, in this folder.
+board: 12x15 TheScrapyard.board
+# Where it stands in the lobby's list, lowest first; the first is the one a
+# lobby that chose none plays.
+order: 3
