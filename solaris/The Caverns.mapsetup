@@ -1,0 +1,43 @@
+# The Caverns (Solaris VII, Maps #5 and #6), the cave arena on its printed
+# maps (Solaris VII Gamemaster's Book p.56): two map sheets laid edge to edge,
+# the hex grid not offset, the first chosen by the Initiative winner and the
+# second by the other player, who also says which side of the first it joins.
+#
+# A MAP SET UP BY ITS PLAYERS: the game finds every `.mapsetup` file in the
+# board set and offers it. Its sheets are the boards in this file's folder.
+
+# What the game calls it, and the battle rules it is fought under: the cave's.
+id: caverns
+arena: cave
+# Its name on the set-up panel and on the board switch (translation keys).
+title: ARENA_CAVERNS
+label: BOARD_PICKER_CAVERNS
+
+# THE SHEETS: this folder's boards 15 hexes by 17, the four halves of the two
+# printed maps, each called by its map and half ("Map5West").
+sheets:
+  size: 15x17
+  name: "Map%d%a+"
+
+# WHO CHOOSES: the roll-off's winner (1) the first sheet, then the other
+# player (2) the second, on a side of the first.
+picks:
+  - chooser: 1
+  - chooser: 2
+    beside: 1
+
+# The joined board's tags.
+tags: [ Arena ]
+
+# THE ROCK: the terrain a 'Mech cannot stand in. A sheet joins another only
+# where their tunnels meet: an open hex of one beside an open hex of the other.
+blocked: impassable
+openings_meet: true
+
+# The sheets write their rock as level 20, as the cave tiles do; three levels
+# over the highest floor blocks every line level 20 did, and lets the camera
+# see down into the tunnels.
+blocked_over_floor: 3
+
+# THE MARKED HEXES: the dragons are on the sheets where the maps print them,
+# so none are laid here.
