@@ -1,7 +1,8 @@
 # Boards: third-party notice
 
 Every `.board` file in this folder is from **MegaMek** 0.51.00.1, its
-`data/boards` folder, by **The MegaMek Team**: https://megamek.org
+`data/boards` folder, by **The MegaMek Team**: https://megamek.org, except
+the boards "Changes made" lists.
 
 ## Which license covers what
 
@@ -9,8 +10,8 @@ Every `.board` file in this folder is from **MegaMek** 0.51.00.1, its
 | --- | --- | --- |
 | MegaMek Data, The MegaMek Team | CC BY-NC-SA 4.0 | `LICENSE-megamek-data.txt`, MegaMek's own `LICENSE.assets`, copied unchanged |
 
-Every file in this folder is from that one source. Each `.board` file carries
-MegaMek's notice in its header:
+Each `.board` file from MegaMek, and `15x15 ColosseumOpen.board` made from
+one, carries MegaMek's notice in its header:
 
 ```
 # MegaMek Data (C) 2025 by The MegaMek Team is licensed under CC BY-NC-SA 4.0.
@@ -32,4 +33,16 @@ or affiliated with Microsoft.
 
 ## Changes made
 
-None. The folder is MegaMek's `data/boards` copied unchanged.
+The folder is MegaMek's `data/boards` copied unchanged, with these boards
+added in `solaris/`, made for the game from the printed Solaris VII maps
+(FASA, 1991):
+
+| Board | From |
+| --- | --- |
+| `15x15 ColosseumOpen.board` | MegaMek's `15x15 Colosseum01.board` with its walls taken away: the Colosseum's open floor (Map #1) |
+| `10x14 ColosseumStagingBays.board` | the staging bays beside the Colosseum (Map #1) |
+| `29x16 TheGlacier.board` | the ice arena (Map #4) |
+| `15x17 CavernsMap5West.board`, `15x17 CavernsMap5East.board`, `15x17 CavernsMap6West.board`, `15x17 CavernsMap6East.board` | the four sheets of the cave maps (Maps #5 and #6) |
+
+and the files that offer them: `The Colosseum.arena`, `The Glacier.arena`
+and `The Caverns.mapsetup`.

@@ -1,0 +1,14 @@
+# The Glacier (Solaris VII, Map #4), a challenge match's arena.
+#
+# AN ARENA: the game finds every `.arena` file in the board set and offers it
+# for a challenge match. Its board is in this file's folder.
+
+# What the game calls it.
+id: glacier
+# Its name in the lobby (a translation key).
+title: ARENA_GLACIER
+# Its board, in this folder.
+board: 29x16 TheGlacier.board
+# Where it stands in the lobby's list, lowest first; the first is the one a
+# lobby that chose none plays.
+order: 5
