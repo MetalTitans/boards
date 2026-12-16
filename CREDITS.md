@@ -1,8 +1,9 @@
 # Boards: third-party notice
 
-Every `.board` file in this folder is from **MegaMek** 0.51.00.1, its
-`data/boards` folder, by **The MegaMek Team**: https://megamek.org, except
-the boards "Changes made" lists.
+Every `.board` file in this folder is from **MegaMek**, the `data/boards`
+folder of its data repository as of December 14, 2026
+(https://github.com/MegaMek/mm-data, commit 8c51d57221), by **The MegaMek
+Team**: https://megamek.org, except the boards "Changes made" lists.
 
 ## Which license covers what
 
@@ -14,7 +15,7 @@ Each `.board` file from MegaMek, and `15x15 ColosseumOpen.board` made from
 one, carries MegaMek's notice in its header:
 
 ```
-# MegaMek Data (C) 2025 by The MegaMek Team is licensed under CC BY-NC-SA 4.0.
+# MegaMek Data (C) 2025-2026 by The MegaMek Team is licensed under CC BY-NC-SA 4.0.
 # To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
 ```
 
